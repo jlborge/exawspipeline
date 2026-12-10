@@ -31,7 +31,7 @@ Resources:
     Type: 'AWS::EC2::Instance'
     Properties:
       # Imatge d'Amazon Linux 2 (Recorda canviar-la segons la teva regió)
-      ImageId: 'ami-0e1c4170d9c01184b' 
+      ImageId: 'ami-05253e540604dbbae' 
       InstanceType: 't3.micro' # Capa gratuïta
       SecurityGroups:
         - !Ref MeuGrupDeSeguretat
